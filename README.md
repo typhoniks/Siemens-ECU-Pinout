@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=siemens_banner"><img src="https://ocsaly.com/wp-content/uploads/2026/11/ocsaly-ecu-pinouts-github-banner-v2.png" alt="Interactive ECU pinouts on Ocsaly: bench wiring, test values and boot pin locations" width="100%"></a>
+  <a href="https://ocsaly.com/ecu-pinouts/?utm_source=github&utm_medium=readme&utm_campaign=ecu_pinouts&utm_content=siemens_banner"><img src="./ecu-pinouts-banner.png" alt="Interactive ECU pinouts on Ocsaly: bench wiring, test values and boot pin locations" width="100%"></a>
 </p>
 
 # Siemens ECU Pinouts (SID, Simos, MSD/MSV, SIM, EMS, PPD)
