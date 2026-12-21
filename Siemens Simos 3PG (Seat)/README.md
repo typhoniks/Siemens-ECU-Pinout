@@ -2,11 +2,7 @@
 
 # Siemens Simos 3PG pinout (Seat)
 
-Connector pinout diagram for the **Siemens Simos 3PG** engine control unit as used in **Seat** vehicles. Click a picture to see it full size.
-
-[![Siemens Simos 3PG Seat pinout, picture 1](./703px-VAG_Siemens_Simos_3PG.jpg)](./703px-VAG_Siemens_Simos_3PG.jpg)
-
-[![Siemens Simos 3PG Seat pinout, picture 2](./800px-VAG_Simos3PG.jpg)](./800px-VAG_Simos3PG.jpg)
+Connector pinout diagram for the **Siemens Simos 3PG** engine control unit as used in **Seat** vehicles. Open the image file in the list above to see it full size.
 
 Same ECU in other makes: [Audi](../Siemens%20Simos%203PG%20%28Audi%29) · [Skoda](../Siemens%20Simos%203PG%20%28Skoda%29) · [Volkswagen](../Siemens%20Simos%203PG%20%28Volkswagen%29)
 

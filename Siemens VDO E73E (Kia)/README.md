@@ -2,11 +2,7 @@
 
 # Siemens VDO E73E pinout (Kia)
 
-Connector pinout diagram for the **Siemens VDO E73E** engine control unit as used in **Kia** vehicles. Click a picture to see it full size.
-
-[![Siemens VDO E73E Kia pinout, picture 1](./SiemensVDO_5WY1747C_skizze.jpg)](./SiemensVDO_5WY1747C_skizze.jpg)
-
-[![Siemens VDO E73E Kia pinout, picture 2](./SiemensVDO_E73E_platine.jpg)](./SiemensVDO_E73E_platine.jpg)
+Connector pinout diagram for the **Siemens VDO E73E** engine control unit as used in **Kia** vehicles. Open the image file in the list above to see it full size.
 
 Same ECU in other makes: [Hyundai](../Siemens%20VDO%20E73E%20%28Hyundai%29)
 

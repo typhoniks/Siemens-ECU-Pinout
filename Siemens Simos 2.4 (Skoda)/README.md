@@ -2,11 +2,7 @@
 
 # Siemens Simos 2.4 pinout (Skoda)
 
-Connector pinout diagram for the **Siemens Simos 2.4** engine control unit as used in **Skoda** vehicles. Click a picture to see it full size.
-
-[![Siemens Simos 2.4 Skoda pinout, picture 1](./604px-VAG_Siemens_Simos_24%20%281%29.jpg)](./604px-VAG_Siemens_Simos_24%20%281%29.jpg)
-
-[![Siemens Simos 2.4 Skoda pinout, picture 2](./800px-VAG_Simos2.4.jpg)](./800px-VAG_Simos2.4.jpg)
+Connector pinout diagram for the **Siemens Simos 2.4** engine control unit as used in **Skoda** vehicles. Open the image file in the list above to see it full size.
 
 Same ECU in other makes: [Audi](../Siemens%20Simos%202.4%20%28Audi%29) · [Seat](../Siemens%20Simos%202.4%20%28Seat%29) · [Volkswagen](../Siemens%20Simos%202.4%20%28Volkswagen%29)
 

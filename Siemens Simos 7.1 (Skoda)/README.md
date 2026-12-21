@@ -2,11 +2,7 @@
 
 # Siemens Simos 7.1 pinout (Skoda)
 
-Connector pinout diagram for the **Siemens Simos 7.1** engine control unit as used in **Skoda** vehicles. Click a picture to see it full size.
-
-[![Siemens Simos 7.1 Skoda pinout, picture 1](./603px-VAG_Siemens_Simos_71%20%281%29.jpg)](./603px-VAG_Siemens_Simos_71%20%281%29.jpg)
-
-[![Siemens Simos 7.1 Skoda pinout, picture 2](./800px-VAG_Simos7.1.jpg)](./800px-VAG_Simos7.1.jpg)
+Connector pinout diagram for the **Siemens Simos 7.1** engine control unit as used in **Skoda** vehicles. Open the image file in the list above to see it full size.
 
 Same ECU in other makes: [Audi](../Siemens%20Simos%207.1%20%28Audi%29) · [Seat](../Siemens%20Simos%207.1%20%28Seat%29) · [Volkswagen](../Siemens%20Simos%207.1%20%28Volkswagen%29)
 

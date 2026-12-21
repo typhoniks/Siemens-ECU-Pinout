@@ -2,9 +2,7 @@
 
 # Siemens Simos 6.22 pinout (Audi)
 
-Connector pinout diagram for the **Siemens Simos 6.22** engine control unit as used in **Audi** vehicles. Click a picture to see it full size.
-
-[![Siemens Simos 6.22 Audi pinout](./636px-Siemens_Simos_622A%20%281%29.jpg)](./636px-Siemens_Simos_622A%20%281%29.jpg)
+Connector pinout diagram for the **Siemens Simos 6.22** engine control unit as used in **Audi** vehicles. Open the image file in the list above to see it full size.
 
 Same ECU in other makes: [Seat](../Siemens%20Simos%206.22%20%28Seat%29) · [Skoda](../Siemens%20Simos%206.22%20%28Skoda%29) · [Volkswagen](../Siemens%20Simos%206.22%20%28Volkswagen%29)
 

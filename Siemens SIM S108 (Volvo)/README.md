@@ -2,11 +2,7 @@
 
 # Siemens SIM S108 pinout (Volvo)
 
-Connector pinout diagram for the **Siemens SIM S108** engine control unit as used in **Volvo** vehicles. Click a picture to see it full size.
-
-[![Siemens SIM S108 Volvo pinout, picture 1](./677px-Volvo_20l_Turbo_Siemens_S108_PL.jpg)](./677px-Volvo_20l_Turbo_Siemens_S108_PL.jpg)
-
-[![Siemens SIM S108 Volvo pinout, picture 2](./Volvo_20l_Turbo_Siemens_S108_SK.jpg)](./Volvo_20l_Turbo_Siemens_S108_SK.jpg)
+Connector pinout diagram for the **Siemens SIM S108** engine control unit as used in **Volvo** vehicles. Open the image file in the list above to see it full size.
 
 **Before you power it on the bench:** use a current-limited 12 to 13.8 V supply and check every pin against the diagram with a multimeter.
 

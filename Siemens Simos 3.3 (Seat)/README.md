@@ -2,11 +2,7 @@
 
 # Siemens Simos 3.3 pinout (Seat)
 
-Connector pinout diagram for the **Siemens Simos 3.3** engine control unit as used in **Seat** vehicles. Click a picture to see it full size.
-
-[![Siemens Simos 3.3 Seat pinout, picture 1](./670px-VAG_Siemens_Simos_33.jpg)](./670px-VAG_Siemens_Simos_33.jpg)
-
-[![Siemens Simos 3.3 Seat pinout, picture 2](./800px-VAG_Simos3.3.jpg)](./800px-VAG_Simos3.3.jpg)
+Connector pinout diagram for the **Siemens Simos 3.3** engine control unit as used in **Seat** vehicles. Open the image file in the list above to see it full size.
 
 Same ECU in other makes: [Audi](../Siemens%20Simos%203.3%20%28Audi%29) · [Skoda](../Siemens%20Simos%203.3%20%28Skoda%29) · [Volkswagen](../Siemens%20Simos%203.3%20%28Volkswagen%29)
 

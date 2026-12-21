@@ -2,11 +2,7 @@
 
 # Siemens VDO E73E pinout (Hyundai)
 
-Connector pinout diagram for the **Siemens VDO E73E** engine control unit as used in **Hyundai** vehicles. Click a picture to see it full size.
-
-[![Siemens VDO E73E Hyundai pinout, picture 1](./SiemensVDO_5WY1747C_skizze%20%281%29.jpg)](./SiemensVDO_5WY1747C_skizze%20%281%29.jpg)
-
-[![Siemens VDO E73E Hyundai pinout, picture 2](./SiemensVDO_E73E_platine.jpg)](./SiemensVDO_E73E_platine.jpg)
+Connector pinout diagram for the **Siemens VDO E73E** engine control unit as used in **Hyundai** vehicles. Open the image file in the list above to see it full size.
 
 Same ECU in other makes: [Kia](../Siemens%20VDO%20E73E%20%28Kia%29)
 
